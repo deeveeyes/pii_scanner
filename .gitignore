@@ -1,1 +1,4 @@
 /target
+.pii_scanner_cache.db*
+pii_findings.csv
+

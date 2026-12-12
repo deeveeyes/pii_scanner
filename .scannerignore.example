@@ -1,0 +1,20 @@
+# Example .scannerignore file for pii_scanner
+# Uses gitignore-style glob patterns relative to the directory containing .scannerignore.
+# Copy to .scannerignore in a scan root or pass via `--ignore-file <PATH>`.
+
+# Exclude build artifacts, dependencies, and caches
+build/
+dist/
+out/
+coverage/
+*.min.js
+*.map
+
+# Exclude synthetic or fixture test datasets when scanning repositories
+fixtures/synthetic/
+test-data/
+
+# Exclude large archive/backup logs or temporary exports
+*.bak
+*.tmp
+archive/*.csv
